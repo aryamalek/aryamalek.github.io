@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arya Malek</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      margin: 2rem;
+      line-height: 1.6;
+    }
+    h1 {
+      color: #333;
+    }
+    #viz {
+      margin-top: 3rem;
+      border: 1px solid #ddd;
+      height: 400px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Hello, I’m Arya Malek</h1>
+  <p>Welcome to my data visualisation portfolio. Here you’ll find projects using D3.js and other tools to tell stories with data.</p>
+
+  <div id="viz">[Placeholder for D3 chart]</div>
+
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <script>
+    // Sample D3 circle
+    const svg = d3.select("#viz")
+      .append("svg")
+      .attr("width", 400)
+      .attr("height", 400);
+
+    svg.append("circle")
+      .attr("cx", 200)
+      .attr("cy", 200)
+      .attr("r", 50)
+      .attr("fill", "steelblue");
+  </script>
+</body>
+</html>
